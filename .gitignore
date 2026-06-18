@@ -1,0 +1,16 @@
+# clasp credentials — never commit
+.clasprc.json
+**/.clasprc.json
+
+# Node
+node_modules/
+npm-debug.log*
+.npm
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
